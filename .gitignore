@@ -56,7 +56,6 @@ fabric.properties
 node_modules
 
 #env file
-.env
 
 #creds
 gcp_creds.json
@@ -69,3 +68,4 @@ assets/.DS_Store
 #secrets
 secret.yaml
 package-lock.json
+config.bat
